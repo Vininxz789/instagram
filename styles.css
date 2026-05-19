@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.inter {
+    font-family: "Inter", sans-serif;
+}
+
+.cabecalho img {
+height: 67px;
+}
+
+.cabecalho {
+    padding: 40px;
+    position: absolute;
+}
+
+.hero {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.main{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+}
+
+.hero img {
+    height: 440px;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 50px;
+    border-left: 2px solid rgba(0, 0, 0, 0.203);
+    justify-content: center;
+}
+
+.form {
+    display: grid;
+    gap: 16px;
+}
+
+.form input {
+    outline: none;
+    border: 1px solid grey;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.entrar {
+    background-color: blue;
+    color: white;
+    border-radius: 50px;
+    padding: 15px;
+    border: none;
+    transition: all 0.3s;
+}
+
+.senha {
+    text-align: center;
+    padding: 5px;
+    text-decoration: none;
+    color: black;border-radius: 50px;
+    transition: all 0.3;
+}
+
+.entrar:hover {
+background-color: rgba(0, 0, 255, 0.123)
+}
+
+.senha:hover {
+    background-color: grey;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar button {
+    padding: 5px;
+    border-radius: 50px;
+}
+
+.navbar button:hover{
+    background-color: grey;
+}
+
+.borda-azul {
+    border: 2px solid blue;
+}
+
+.borda-cinza {
+    border: 2px solid grey;
+}
+
+.navbar img {
+    height: 100px;
+}
+
+.hero h1 {
+    padding: 0 3rem;
+    font-size: 2.5rem;
+    margin-top: 8rem;
+    text-align: center;
+    font-weight: 300;
+}
+
+.rodape {
+padding: 1em 5em;
+display: flex;
+align-items: center;
+justify-content: center;
+border-top: 1px solid grey;
+flex-direction: column;
+gap: 2em;
+}
+
+.ancoras {
+    display: flex;
+    gap: 1em;
+}
+
+.ancoras a {
+    color: rgb(124, 124, 124);
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.copy {
+    color: rgb(124, 124, 124);
+    font-size: 12px;
+}
+
+.copy select {
+    outline: none;
+    border: none;
+    color: rgb(124, 124, 124);
+}
+
+.colorido {
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-image: linear-gradient(to right, #ff5c00, #ff0069, #d300c5);
+}
